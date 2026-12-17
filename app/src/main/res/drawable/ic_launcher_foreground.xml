@@ -1,0 +1,4 @@
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/ic_bloom"
+    android:insetLeft="14.5%" android:insetRight="14.5%"
+    android:insetTop="13%" android:insetBottom="16%" />

@@ -1,0 +1,22 @@
+<resources>
+    <string name="wallpaper">Обои</string>
+    <string name="language">Язык</string>
+    <string name="backups">Копии</string>
+    <string name="tv_settings">Настройки ТВ</string>
+    <string name="follow_system">Язык системы</string>
+    <string name="moonlight">Лунный свет</string>
+    <string name="sunset">Закат</string>
+    <string name="lilac">Сирень</string>
+    <string name="forest">Лес</string>
+    <string name="export_json">Экспорт в JSON</string>
+    <string name="import_json">Импорт из JSON</string>
+    <string name="previous">Вернуть предыдущие настройки</string>
+    <string name="confirm_restore">Заменить все профили и настройки данными из этой копии?</string>
+    <string name="restore">Восстановить</string>
+    <string name="cancel">Отмена</string>
+    <string name="saved">Копия сохранена</string>
+    <string name="restored">Настройки восстановлены</string>
+    <string name="failure">Не удалось выполнить действие</string>
+    <string name="no_previous">Нет предыдущих настроек</string>
+    <string name="retry">Повторить</string>
+</resources>

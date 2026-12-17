@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 320 180">
+  <defs>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#33236e"/>
+      <stop offset="1" stop-color="#170a29"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="180" fill="url(#violet)"/>
+  <g transform="translate(27 42) scale(.18)">
+    <image href="lotus/lotus-color-symbol.svg" width="512" height="512"/>
+  </g>
+  <path fill="#fff6fb" fill-rule="evenodd" d="M115,71H132C147,71 149,86 140,90C152,93 148,111 134,111H115ZM123,78V87H132C139,87 139,78 132,78ZM123,94V104H133C141,104 141,94 133,94ZM152,69H160V111H152ZM180,81a15,15 0,1 0,0.01 0ZM180,88a7.3,8.2 0,1 0,0.01 0ZM214,81a15,15 0,1 0,0.01 0ZM214,88a7.3,8.2 0,1 0,0.01 0ZM234,82H242V85Q250,77 257,85C264,77 277,80 277,92V111H269V94C269,85 260,86 260,94V111H252V94C252,85 242,86 242,94V111H234Z"/>
+</svg>

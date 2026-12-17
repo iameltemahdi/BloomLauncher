@@ -1,0 +1,22 @@
+<resources>
+    <string name="wallpaper">Fondo</string>
+    <string name="language">Idioma</string>
+    <string name="backups">Copias</string>
+    <string name="tv_settings">Ajustes de TV</string>
+    <string name="follow_system">Idioma del sistema</string>
+    <string name="moonlight">Luz de luna</string>
+    <string name="sunset">Atardecer</string>
+    <string name="lilac">Lila</string>
+    <string name="forest">Bosque</string>
+    <string name="export_json">Exportar a JSON</string>
+    <string name="import_json">Importar desde JSON</string>
+    <string name="previous">Restaurar ajustes anteriores</string>
+    <string name="confirm_restore">¿Sustituir todos los perfiles y ajustes por los de esta copia?</string>
+    <string name="restore">Restaurar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="saved">Copia guardada</string>
+    <string name="restored">Ajustes restaurados</string>
+    <string name="failure">No se pudo completar la acción</string>
+    <string name="no_previous">No hay ajustes anteriores</string>
+    <string name="retry">Reintentar</string>
+</resources>

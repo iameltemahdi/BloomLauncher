@@ -1,0 +1,22 @@
+<resources>
+    <string name="wallpaper">الخلفية</string>
+    <string name="language">اللغة</string>
+    <string name="backups">النسخ الاحتياطية</string>
+    <string name="tv_settings">إعدادات التلفاز</string>
+    <string name="follow_system">لغة النظام</string>
+    <string name="moonlight">ضوء القمر</string>
+    <string name="sunset">الغروب</string>
+    <string name="lilac">الليلك</string>
+    <string name="forest">الغابة</string>
+    <string name="export_json">تصدير إلى JSON</string>
+    <string name="import_json">استيراد من JSON</string>
+    <string name="previous">استعادة الإعدادات السابقة</string>
+    <string name="confirm_restore">هل تريد استبدال جميع الملفات الشخصية والإعدادات بهذه النسخة الاحتياطية؟</string>
+    <string name="restore">استعادة</string>
+    <string name="cancel">إلغاء</string>
+    <string name="saved">تم حفظ النسخة الاحتياطية</string>
+    <string name="restored">تمت استعادة الإعدادات</string>
+    <string name="failure">تعذّر إكمال هذا الإجراء</string>
+    <string name="no_previous">لا توجد إعدادات سابقة</string>
+    <string name="retry">إعادة المحاولة</string>
+</resources>

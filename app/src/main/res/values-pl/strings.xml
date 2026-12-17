@@ -1,0 +1,22 @@
+<resources>
+    <string name="wallpaper">Tapeta</string>
+    <string name="language">Język</string>
+    <string name="backups">Kopie</string>
+    <string name="tv_settings">Ustawienia TV</string>
+    <string name="follow_system">Język systemu</string>
+    <string name="moonlight">Blask księżyca</string>
+    <string name="sunset">Zachód słońca</string>
+    <string name="lilac">Bez</string>
+    <string name="forest">Las</string>
+    <string name="export_json">Eksportuj do JSON</string>
+    <string name="import_json">Importuj z JSON</string>
+    <string name="previous">Przywróć poprzednie ustawienia</string>
+    <string name="confirm_restore">Zastąpić wszystkie profile i ustawienia tą kopią?</string>
+    <string name="restore">Przywróć</string>
+    <string name="cancel">Anuluj</string>
+    <string name="saved">Zapisano kopię</string>
+    <string name="restored">Przywrócono ustawienia</string>
+    <string name="failure">Nie udało się wykonać działania</string>
+    <string name="no_previous">Brak poprzednich ustawień</string>
+    <string name="retry">Spróbuj ponownie</string>
+</resources>

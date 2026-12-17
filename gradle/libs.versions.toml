@@ -1,0 +1,32 @@
+[versions]
+agp = "9.2.1"
+kotlin = "2.3.21"
+compose = "2026.09.00"
+lifecycle = "2.10.0"
+coroutines = "1.10.2"
+media3 = "1.11.1"
+
+[plugins]
+application = { id = "com.android.application", version.ref = "agp" }
+compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+
+[libraries]
+compose-bom = { module = "androidx.compose:compose-bom", version.ref = "compose" }
+compose-foundation = { module = "androidx.compose.foundation:foundation" }
+compose-material3 = { module = "androidx.compose.material3:material3", version = "1.5.0" }
+compose-ui = { module = "androidx.compose.ui:ui" }
+tv-material = { module = "androidx.tv:tv-material", version = "1.1.0" }
+activity = { module = "androidx.activity:activity-compose", version = "1.13.0" }
+lifecycle-compose = { module = "androidx.lifecycle:lifecycle-runtime-compose", version.ref = "lifecycle" }
+lifecycle-viewmodel = { module = "androidx.lifecycle:lifecycle-viewmodel-ktx", version.ref = "lifecycle" }
+coroutines = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "coroutines" }
+serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version = "1.10.0" }
+datastore = { module = "androidx.datastore:datastore", version = "1.2.1" }
+palette = { module = "androidx.palette:palette-ktx", version = "1.0.0" }
+media3-exoplayer = { module = "androidx.media3:media3-exoplayer", version.ref = "media3" }
+media3-ui = { module = "androidx.media3:media3-ui", version.ref = "media3" }
+coil = { module = "io.coil-kt.coil3:coil-compose", version = "3.3.0" }
+junit = { module = "junit:junit", version = "4.13.2" }
+android-junit = { module = "androidx.test.ext:junit", version = "1.3.0" }
+android-runner = { module = "androidx.test:runner", version = "1.7.0" }

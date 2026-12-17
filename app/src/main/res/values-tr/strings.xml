@@ -1,0 +1,22 @@
+<resources>
+    <string name="wallpaper">Duvar kâğıdı</string>
+    <string name="language">Dil</string>
+    <string name="backups">Yedekler</string>
+    <string name="tv_settings">TV ayarları</string>
+    <string name="follow_system">Sistem dili</string>
+    <string name="moonlight">Ay ışığı</string>
+    <string name="sunset">Gün batımı</string>
+    <string name="lilac">Leylak</string>
+    <string name="forest">Orman</string>
+    <string name="export_json">JSON olarak dışa aktar</string>
+    <string name="import_json">JSON dosyasından içe aktar</string>
+    <string name="previous">Önceki ayarları geri yükle</string>
+    <string name="confirm_restore">Tüm profiller ve ayarlar bu yedekle değiştirilsin mi?</string>
+    <string name="restore">Geri yükle</string>
+    <string name="cancel">İptal</string>
+    <string name="saved">Yedek kaydedildi</string>
+    <string name="restored">Ayarlar geri yüklendi</string>
+    <string name="failure">İşlem tamamlanamadı</string>
+    <string name="no_previous">Önceki ayarlar bulunamadı</string>
+    <string name="retry">Tekrar dene</string>
+</resources>

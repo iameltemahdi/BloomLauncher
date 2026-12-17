@@ -1,0 +1,22 @@
+<resources>
+    <string name="wallpaper">Hintergrund</string>
+    <string name="language">Sprache</string>
+    <string name="backups">Sicherungen</string>
+    <string name="tv_settings">TV-Einstellungen</string>
+    <string name="follow_system">Systemsprache</string>
+    <string name="moonlight">Mondlicht</string>
+    <string name="sunset">Abendrot</string>
+    <string name="lilac">Flieder</string>
+    <string name="forest">Wald</string>
+    <string name="export_json">Als JSON exportieren</string>
+    <string name="import_json">Aus JSON importieren</string>
+    <string name="previous">Vorherige Einstellungen wiederherstellen</string>
+    <string name="confirm_restore">Alle Profile und Einstellungen durch diese Sicherung ersetzen?</string>
+    <string name="restore">Wiederherstellen</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="saved">Sicherung gespeichert</string>
+    <string name="restored">Einstellungen wiederhergestellt</string>
+    <string name="failure">Aktion fehlgeschlagen</string>
+    <string name="no_previous">Keine vorherigen Einstellungen verfügbar</string>
+    <string name="retry">Erneut versuchen</string>
+</resources>

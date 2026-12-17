@@ -1,0 +1,22 @@
+<resources>
+    <string name="wallpaper">Sfondo</string>
+    <string name="language">Lingua</string>
+    <string name="backups">Backup</string>
+    <string name="tv_settings">Impostazioni TV</string>
+    <string name="follow_system">Lingua di sistema</string>
+    <string name="moonlight">Chiaro di luna</string>
+    <string name="sunset">Tramonto</string>
+    <string name="lilac">Lillà</string>
+    <string name="forest">Foresta</string>
+    <string name="export_json">Esporta in JSON</string>
+    <string name="import_json">Importa da JSON</string>
+    <string name="previous">Ripristina impostazioni precedenti</string>
+    <string name="confirm_restore">Sostituire tutti i profili e le impostazioni con questo backup?</string>
+    <string name="restore">Ripristina</string>
+    <string name="cancel">Annulla</string>
+    <string name="saved">Backup salvato</string>
+    <string name="restored">Impostazioni ripristinate</string>
+    <string name="failure">Impossibile completare l’azione</string>
+    <string name="no_previous">Nessuna impostazione precedente</string>
+    <string name="retry">Riprova</string>
+</resources>

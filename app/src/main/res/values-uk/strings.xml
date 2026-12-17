@@ -1,0 +1,22 @@
+<resources>
+    <string name="wallpaper">Шпалери</string>
+    <string name="language">Мова</string>
+    <string name="backups">Копії</string>
+    <string name="tv_settings">Налаштування ТБ</string>
+    <string name="follow_system">Мова системи</string>
+    <string name="moonlight">Місячне сяйво</string>
+    <string name="sunset">Захід сонця</string>
+    <string name="lilac">Бузок</string>
+    <string name="forest">Ліс</string>
+    <string name="export_json">Експорт у JSON</string>
+    <string name="import_json">Імпорт із JSON</string>
+    <string name="previous">Відновити попередні налаштування</string>
+    <string name="confirm_restore">Замінити всі профілі й налаштування даними з цієї копії?</string>
+    <string name="restore">Відновити</string>
+    <string name="cancel">Скасувати</string>
+    <string name="saved">Копію збережено</string>
+    <string name="restored">Налаштування відновлено</string>
+    <string name="failure">Не вдалося виконати дію</string>
+    <string name="no_previous">Немає попередніх налаштувань</string>
+    <string name="retry">Спробувати ще раз</string>
+</resources>

@@ -1,0 +1,22 @@
+<resources>
+    <string name="wallpaper">वॉलपेपर</string>
+    <string name="language">भाषा</string>
+    <string name="backups">बैकअप</string>
+    <string name="tv_settings">टीवी सेटिंग</string>
+    <string name="follow_system">सिस्टम की भाषा</string>
+    <string name="moonlight">चाँदनी</string>
+    <string name="sunset">सूर्यास्त</string>
+    <string name="lilac">बकाइन</string>
+    <string name="forest">जंगल</string>
+    <string name="export_json">JSON में निर्यात करें</string>
+    <string name="import_json">JSON से आयात करें</string>
+    <string name="previous">पिछली सेटिंग वापस लाएँ</string>
+    <string name="confirm_restore">इस बैकअप से सभी प्रोफ़ाइल और सेटिंग बदलें?</string>
+    <string name="restore">वापस लाएँ</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="saved">बैकअप सहेजा गया</string>
+    <string name="restored">सेटिंग वापस आ गईं</string>
+    <string name="failure">कार्रवाई पूरी नहीं हुई</string>
+    <string name="no_previous">पिछली सेटिंग उपलब्ध नहीं है</string>
+    <string name="retry">फिर कोशिश करें</string>
+</resources>

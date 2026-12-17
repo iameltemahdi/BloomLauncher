@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name" translatable="false">Bloom Launcher</string>
+    <string name="brand" translatable="false">Bloom</string>
+    <string name="wallpaper">Wallpaper</string>
+    <string name="language">Language</string>
+    <string name="backups">Backups</string>
+    <string name="tv_settings">TV settings</string>
+    <string name="follow_system">System language</string>
+    <string name="moonlight">Moonlight</string>
+    <string name="sunset">Sunset</string>
+    <string name="lilac">Lilac</string>
+    <string name="forest">Forest</string>
+    <string name="export_json">Export to JSON</string>
+    <string name="import_json">Import from JSON</string>
+    <string name="previous">Restore previous settings</string>
+    <string name="confirm_restore">Replace all profiles and settings with this backup?</string>
+    <string name="restore">Restore</string>
+    <string name="cancel">Cancel</string>
+    <string name="saved">Backup saved</string>
+    <string name="restored">Settings restored</string>
+    <string name="failure">Couldn’t complete this action</string>
+    <string name="no_previous">No previous settings available</string>
+    <string name="retry">Try again</string>
+</resources>

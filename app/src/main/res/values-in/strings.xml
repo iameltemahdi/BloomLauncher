@@ -1,0 +1,22 @@
+<resources>
+    <string name="wallpaper">Wallpaper</string>
+    <string name="language">Bahasa</string>
+    <string name="backups">Cadangan</string>
+    <string name="tv_settings">Setelan TV</string>
+    <string name="follow_system">Bahasa sistem</string>
+    <string name="moonlight">Cahaya bulan</string>
+    <string name="sunset">Senja</string>
+    <string name="lilac">Lila</string>
+    <string name="forest">Hutan</string>
+    <string name="export_json">Ekspor ke JSON</string>
+    <string name="import_json">Impor dari JSON</string>
+    <string name="previous">Pulihkan setelan sebelumnya</string>
+    <string name="confirm_restore">Ganti semua profil dan setelan dengan cadangan ini?</string>
+    <string name="restore">Pulihkan</string>
+    <string name="cancel">Batal</string>
+    <string name="saved">Cadangan disimpan</string>
+    <string name="restored">Setelan dipulihkan</string>
+    <string name="failure">Tindakan gagal</string>
+    <string name="no_previous">Tidak ada setelan sebelumnya</string>
+    <string name="retry">Coba lagi</string>
+</resources>

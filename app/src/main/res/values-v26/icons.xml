@@ -1,0 +1,4 @@
+<resources>
+    <!-- Adaptive launchers apply the requested mask to the same layers. -->
+    <item type="mipmap" name="ic_launcher_round">@mipmap/ic_launcher</item>
+</resources>

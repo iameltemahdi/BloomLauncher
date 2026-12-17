@@ -1,0 +1,22 @@
+<resources>
+    <string name="wallpaper">Achtergrond</string>
+    <string name="language">Taal</string>
+    <string name="backups">Back-ups</string>
+    <string name="tv_settings">Tv-instellingen</string>
+    <string name="follow_system">Systeemtaal</string>
+    <string name="moonlight">Maanlicht</string>
+    <string name="sunset">Zonsondergang</string>
+    <string name="lilac">Sering</string>
+    <string name="forest">Bos</string>
+    <string name="export_json">Exporteren naar JSON</string>
+    <string name="import_json">Importeren uit JSON</string>
+    <string name="previous">Vorige instellingen terugzetten</string>
+    <string name="confirm_restore">Alle profielen en instellingen vervangen door deze back-up?</string>
+    <string name="restore">Herstellen</string>
+    <string name="cancel">Annuleren</string>
+    <string name="saved">Back-up opgeslagen</string>
+    <string name="restored">Instellingen hersteld</string>
+    <string name="failure">Actie mislukt</string>
+    <string name="no_previous">Geen vorige instellingen beschikbaar</string>
+    <string name="retry">Opnieuw proberen</string>
+</resources>

@@ -1,0 +1,22 @@
+<resources>
+    <string name="wallpaper">壁纸</string>
+    <string name="language">语言</string>
+    <string name="backups">备份</string>
+    <string name="tv_settings">电视设置</string>
+    <string name="follow_system">系统语言</string>
+    <string name="moonlight">月光</string>
+    <string name="sunset">日落</string>
+    <string name="lilac">丁香</string>
+    <string name="forest">森林</string>
+    <string name="export_json">导出为 JSON</string>
+    <string name="import_json">从 JSON 导入</string>
+    <string name="previous">恢复之前的设置</string>
+    <string name="confirm_restore">用此备份替换所有个人资料和设置吗？</string>
+    <string name="restore">恢复</string>
+    <string name="cancel">取消</string>
+    <string name="saved">备份已保存</string>
+    <string name="restored">设置已恢复</string>
+    <string name="failure">无法完成操作</string>
+    <string name="no_previous">没有之前的设置</string>
+    <string name="retry">重试</string>
+</resources>

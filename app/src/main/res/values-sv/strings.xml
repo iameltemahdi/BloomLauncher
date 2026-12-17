@@ -1,0 +1,22 @@
+<resources>
+    <string name="wallpaper">Bakgrund</string>
+    <string name="language">Språk</string>
+    <string name="backups">Säkerhetskopior</string>
+    <string name="tv_settings">Tv-inställningar</string>
+    <string name="follow_system">Systemspråk</string>
+    <string name="moonlight">Månsken</string>
+    <string name="sunset">Solnedgång</string>
+    <string name="lilac">Syren</string>
+    <string name="forest">Skog</string>
+    <string name="export_json">Exportera till JSON</string>
+    <string name="import_json">Importera från JSON</string>
+    <string name="previous">Återställ tidigare inställningar</string>
+    <string name="confirm_restore">Ersätta alla profiler och inställningar med den här säkerhetskopian?</string>
+    <string name="restore">Återställ</string>
+    <string name="cancel">Avbryt</string>
+    <string name="saved">Säkerhetskopia sparad</string>
+    <string name="restored">Inställningar återställda</string>
+    <string name="failure">Åtgärden misslyckades</string>
+    <string name="no_previous">Inga tidigare inställningar</string>
+    <string name="retry">Försök igen</string>
+</resources>

@@ -1,0 +1,22 @@
+<resources>
+    <string name="wallpaper">壁紙</string>
+    <string name="language">言語</string>
+    <string name="backups">バックアップ</string>
+    <string name="tv_settings">テレビの設定</string>
+    <string name="follow_system">システムの言語</string>
+    <string name="moonlight">月明かり</string>
+    <string name="sunset">夕焼け</string>
+    <string name="lilac">ライラック</string>
+    <string name="forest">森</string>
+    <string name="export_json">JSON に書き出す</string>
+    <string name="import_json">JSON から読み込む</string>
+    <string name="previous">以前の設定に戻す</string>
+    <string name="confirm_restore">すべてのプロフィールと設定をこのバックアップで置き換えますか？</string>
+    <string name="restore">復元</string>
+    <string name="cancel">キャンセル</string>
+    <string name="saved">バックアップを保存しました</string>
+    <string name="restored">設定を復元しました</string>
+    <string name="failure">操作を完了できませんでした</string>
+    <string name="no_previous">以前の設定はありません</string>
+    <string name="retry">再試行</string>
+</resources>
